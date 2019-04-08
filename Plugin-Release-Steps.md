@@ -5,6 +5,6 @@
 git checkout master
 git pull origin master
 git tag -a 2.0.3 -m "Tagging Version 2.0.3"
-# Following should trigger GH to release plugin on wp.org.
+# Following should trigger GitHub Action to release plugin on WP.org.
 git push origin 2.0.3
 ```
