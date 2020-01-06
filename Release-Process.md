@@ -23,7 +23,7 @@
   - `git checkout master`
   - `git pull origin master`
   - `git tag -a x.x.x -m "Tag Version x.x.x"`, replace x.x.x with planned release version
-  - `git push origin x.x.x` - This will trigger GitHub Action that will deploy tag contents to https://wordpress.org/plugins/nginx-helper
+  - `git push origin x.x.x` - This will trigger [GitHub Action](https://github.com/rtCamp/action-wordpress-org-plugin-deploy) that will deploy tag contents to https://wordpress.org/plugins/nginx-helper
 
 **Post Release on WordPress.org**
 
